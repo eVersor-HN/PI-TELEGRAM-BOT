@@ -2,7 +2,7 @@
 
 Guide for Telegram bots on a Raspberry Pi. English PDF, two example bots, systemd autostart, recovery and backups. CC0.
 
-Version 1.2.0 · Raspberry Pi OS · CC0-1.0 · active
+Version 1.2.0 · Raspberry Pi OS · CC0-1.0 · paused
 
 ## Download
 
